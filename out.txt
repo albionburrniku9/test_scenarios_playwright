@@ -1,0 +1,63 @@
+﻿
+Running 3 tests using 1 worker
+
+[1A[2K[1/3] [chromium] ΓÇ║ tests\login.spec.ts:4:7 ΓÇ║ Login Automation Test Cases ΓÇ║ Test Case 1: Successful Login
+[1A[2K  1) [chromium] ΓÇ║ tests\login.spec.ts:4:7 ΓÇ║ Login Automation Test Cases ΓÇ║ Test Case 1: Successful Login 
+
+    Error: page.goto: net::ERR_CONNECTION_TIMED_OUT at https://practicetestautomation.com/practice-test-login/
+    Call log:
+    [2m  - navigating to "https://practicetestautomation.com/practice-test-login/", waiting until "load"[22m
+
+
+      3 | test.describe('Login Automation Test Cases', () => {
+      4 |   test('Test Case 1: Successful Login', async ({ page }) => {
+    > 5 |     await page.goto('https://practicetestautomation.com/practice-test-login/');
+        |                ^
+      6 |     await expect(page).toHaveURL(/.*practice-test-login/);
+      7 |     
+      8 |     await page.locator('#username').fill('practice');
+        at C:\Users\AlbionB\TestScenarios\Testing\tests\login.spec.ts:5:16
+
+
+[1A[2K[2/3] [chromium] ΓÇ║ tests\login.spec.ts:17:7 ΓÇ║ Login Automation Test Cases ΓÇ║ Test Case 2: Invalid Username
+[1A[2K  2) [chromium] ΓÇ║ tests\login.spec.ts:17:7 ΓÇ║ Login Automation Test Cases ΓÇ║ Test Case 2: Invalid Username 
+
+    Error: page.goto: net::ERR_CONNECTION_TIMED_OUT at https://practicetestautomation.com/practice-test-login/
+    Call log:
+    [2m  - navigating to "https://practicetestautomation.com/practice-test-login/", waiting until "load"[22m
+
+
+      16 |
+      17 |   test('Test Case 2: Invalid Username', async ({ page }) => {
+    > 18 |     await page.goto('https://practicetestautomation.com/practice-test-login/');
+         |                ^
+      19 |     await expect(page).toHaveURL(/.*practice-test-login/);
+      20 |     
+      21 |     await page.locator('#username').fill('wrongUser');
+        at C:\Users\AlbionB\TestScenarios\Testing\tests\login.spec.ts:18:16
+
+
+[1A[2K[3/3] [chromium] ΓÇ║ tests\login.spec.ts:29:7 ΓÇ║ Login Automation Test Cases ΓÇ║ Test Case 3: Invalid Password
+[1A[2K  3) [chromium] ΓÇ║ tests\login.spec.ts:29:7 ΓÇ║ Login Automation Test Cases ΓÇ║ Test Case 3: Invalid Password 
+
+    Error: page.goto: net::ERR_CONNECTION_TIMED_OUT at https://practicetestautomation.com/practice-test-login/
+    Call log:
+    [2m  - navigating to "https://practicetestautomation.com/practice-test-login/", waiting until "load"[22m
+
+
+      28 |
+      29 |   test('Test Case 3: Invalid Password', async ({ page }) => {
+    > 30 |     await page.goto('https://practicetestautomation.com/practice-test-login/');
+         |                ^
+      31 |     await expect(page).toHaveURL(/.*practice-test-login/);
+      32 |     
+      33 |     await page.locator('#username').fill('practice');
+        at C:\Users\AlbionB\TestScenarios\Testing\tests\login.spec.ts:30:16
+
+
+[1A[2K  3 failed
+    [chromium] ΓÇ║ tests\login.spec.ts:4:7 ΓÇ║ Login Automation Test Cases ΓÇ║ Test Case 1: Successful Login 
+    [chromium] ΓÇ║ tests\login.spec.ts:17:7 ΓÇ║ Login Automation Test Cases ΓÇ║ Test Case 2: Invalid Username 
+    [chromium] ΓÇ║ tests\login.spec.ts:29:7 ΓÇ║ Login Automation Test Cases ΓÇ║ Test Case 3: Invalid Password 
+
+[36m  Serving HTML report at http://localhost:9323. Press Ctrl+C to quit.[39m

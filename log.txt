@@ -1,0 +1,87 @@
+﻿
+Running 3 tests using 1 worker
+
+  Γ£ÿ  1 [chromium] ΓÇ║ tests\login.spec.ts:4:7 ΓÇ║ Login Automation Test Cases ΓÇ║ Test Case 1: Successful Login (13.6s)
+  Γ£ÿ  2 [chromium] ΓÇ║ tests\login.spec.ts:17:7 ΓÇ║ Login Automation Test Cases ΓÇ║ Test Case 2: Invalid Username (8.7s)
+  Γ£ÿ  3 [chromium] ΓÇ║ tests\login.spec.ts:29:7 ΓÇ║ Login Automation Test Cases ΓÇ║ Test Case 3: Invalid Password (8.7s)
+
+
+  1) [chromium] ΓÇ║ tests\login.spec.ts:4:7 ΓÇ║ Login Automation Test Cases ΓÇ║ Test Case 1: Successful Login 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: getByRole('link', { name: /Log out/i })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 5000ms[22m
+    [2m  - waiting for getByRole('link', { name: /Log out/i })[22m
+
+
+      12 |     await expect(page).toHaveURL(/.*\/secure/);
+      13 |     await expect(page.locator('text=You logged into a secure area!')).toBeVisible();
+    > 14 |     await expect(page.getByRole('link', { name: /Log out/i })).toBeVisible();
+         |                                                                ^
+      15 |   });
+      16 |
+      17 |   test('Test Case 2: Invalid Username', async ({ page }) => {
+        at C:\Users\AlbionB\TestScenarios\Testing\tests\login.spec.ts:14:64
+
+    Error Context: test-results\login-Login-Automation-Tes-19315-est-Case-1-Successful-Login-chromium\error-context.md
+
+  2) [chromium] ΓÇ║ tests\login.spec.ts:17:7 ΓÇ║ Login Automation Test Cases ΓÇ║ Test Case 2: Invalid Username 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoContainText[2m([22m[32mexpected[39m[2m)[22m failed
+
+    Locator: locator('#error')
+    Expected pattern: [32m/invalid/i[39m
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+    [2m  - Expect "toContainText" with timeout 5000ms[22m
+    [2m  - waiting for locator('#error')[22m
+
+
+      23 |     await page.locator('button#submit-login').click();
+      24 |
+    > 25 |     await expect(page.locator('#error')).toContainText(/invalid/i);
+         |                                          ^
+      26 |     await expect(page).toHaveURL(/.*login/);
+      27 |   });
+      28 |
+        at C:\Users\AlbionB\TestScenarios\Testing\tests\login.spec.ts:25:42
+
+    Error Context: test-results\login-Login-Automation-Tes-d7559-est-Case-2-Invalid-Username-chromium\error-context.md
+
+  3) [chromium] ΓÇ║ tests\login.spec.ts:29:7 ΓÇ║ Login Automation Test Cases ΓÇ║ Test Case 3: Invalid Password 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoContainText[2m([22m[32mexpected[39m[2m)[22m failed
+
+    Locator: locator('#error')
+    Expected pattern: [32m/invalid/i[39m
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+    [2m  - Expect "toContainText" with timeout 5000ms[22m
+    [2m  - waiting for locator('#error')[22m
+
+
+      35 |     await page.locator('button#submit-login').click();
+      36 |
+    > 37 |     await expect(page.locator('#error')).toContainText(/invalid/i);
+         |                                          ^
+      38 |     await expect(page).toHaveURL(/.*login/);
+      39 |   });
+      40 | });
+        at C:\Users\AlbionB\TestScenarios\Testing\tests\login.spec.ts:37:42
+
+    Error Context: test-results\login-Login-Automation-Tes-4a67a-est-Case-3-Invalid-Password-chromium\error-context.md
+
+  3 failed
+    [chromium] ΓÇ║ tests\login.spec.ts:4:7 ΓÇ║ Login Automation Test Cases ΓÇ║ Test Case 1: Successful Login 
+    [chromium] ΓÇ║ tests\login.spec.ts:17:7 ΓÇ║ Login Automation Test Cases ΓÇ║ Test Case 2: Invalid Username 
+    [chromium] ΓÇ║ tests\login.spec.ts:29:7 ΓÇ║ Login Automation Test Cases ΓÇ║ Test Case 3: Invalid Password 
